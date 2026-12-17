@@ -23,6 +23,6 @@ services:
       - key: MKL_NUM_THREADS
         value: "1"
       - key: WASTE_CORS_ORIGINS
-        value: http://localhost:5173,http://127.0.0.1:5173
+        value: https://waste-classifier-ai-cv.web.app,https://waste-classifier-ai-cv.firebaseapp.com,http://localhost:5173,http://127.0.0.1:5173
       - key: WASTE_CORS_ORIGIN_REGEX
-        value: ^https://([a-z0-9-]+\.)?(web\.app|firebaseapp\.com)$
+        value: ^https://waste-classifier-ai-cv\.(web\.app|firebaseapp\.com)$
