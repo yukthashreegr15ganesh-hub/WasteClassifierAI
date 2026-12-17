@@ -18,6 +18,7 @@ from backend.app.config import (
     ALLOWED_MIME_TYPES,
     MAX_UPLOAD_SIZE_BYTES,
     MODELS_DIR,
+    TORCH_NUM_THREADS,
 )
 from backend.services.ml_core import (
     GradCAMExplainer,
@@ -56,6 +57,8 @@ class WasteClassifierService:
 
     def load(self) -> None:
         """Load trained weights, class mapping, and configs from disk."""
+        if TORCH_NUM_THREADS is not None and TORCH_NUM_THREADS > 0:
+            torch.set_num_threads(TORCH_NUM_THREADS)
         weights_path = self.models_dir / "waste_classifier.pt"
         mapping_path = self.models_dir / "class_mapping.json"
         config_path = self.models_dir / "model_config.json"

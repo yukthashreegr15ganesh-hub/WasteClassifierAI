@@ -7,7 +7,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI, File, HTTPException, Query, UploadFile, status
 from fastapi.middleware.cors import CORSMiddleware
 
-from backend.app.config import CORS_ORIGINS, MAX_UPLOAD_SIZE_BYTES
+from backend.app.config import CORS_ORIGINS, CORS_ORIGIN_REGEX, MAX_UPLOAD_SIZE_BYTES
 from backend.app.schemas import (
     ClassesResponse,
     DeleteHistoryResponse,
@@ -42,6 +42,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=CORS_ORIGINS,
+    allow_origin_regex=CORS_ORIGIN_REGEX,
     allow_credentials=False,
     allow_methods=["GET", "POST", "DELETE", "OPTIONS"],
     allow_headers=["*"],

@@ -30,3 +30,7 @@ CORS_ORIGINS = (
     if _env_origins
     else DEFAULT_CORS_ORIGINS
 )
+CORS_ORIGIN_REGEX = os.getenv("WASTE_CORS_ORIGIN_REGEX") or None
+
+_torch_threads_raw = os.getenv("WASTE_TORCH_THREADS", "").strip()
+TORCH_NUM_THREADS = int(_torch_threads_raw) if _torch_threads_raw else None
