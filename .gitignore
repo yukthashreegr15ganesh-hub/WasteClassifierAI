@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Databases & local uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/database/*.db
+backend/uploads/
+
+# Large dataset raw files (keep processed metadata/reports)
+ml/datasets/raw/
+ml/datasets/processed/
+ml/datasets/*.zip
+ml/datasets/*.tar.gz
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

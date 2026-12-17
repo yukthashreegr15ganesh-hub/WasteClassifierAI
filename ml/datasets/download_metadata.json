@@ -1,0 +1,15 @@
+{
+  "dataset_name": "TrashNet",
+  "repository": "https://github.com/garythung/trashnet",
+  "license": "MIT",
+  "source_used": "github:garythung/trashnet/data/dataset-resized.zip",
+  "raw_counts": {
+    "cardboard": 403,
+    "glass": 501,
+    "metal": 410,
+    "paper": 594,
+    "plastic": 482,
+    "trash": 137
+  },
+  "raw_total": 2527
+}

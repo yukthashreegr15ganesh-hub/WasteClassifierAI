@@ -1,0 +1,1 @@
+"""WasteClassifierAI backend package."""

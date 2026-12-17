@@ -1,0 +1,11 @@
+{
+  "model_name": "WasteClassifierAI",
+  "selected_architecture": "mobilenet_v3_large",
+  "num_classes": 6,
+  "used_pretrained_weights": true,
+  "total_parameters": 4209718,
+  "trained_on_device": "cpu",
+  "best_epoch": 10,
+  "gradcam_supported": true,
+  "gradcam_target_layer": "model.features[-1]"
+}
